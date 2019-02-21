@@ -44,3 +44,10 @@
  * index on `watchlist_id`
  * index on `stock_id`
 
+## `articles`
+| *column name* | *data type* | *details*                       |
+|---------------|-------------|---------------------------------|
+|id            | integer     | not null, primary key           |
+| title         | string      | not null, indexed               |
+| body          | string      | not null                        |
+ * index on `title, unique: true`
