@@ -36,8 +36,7 @@
 | *column name* | *data type* | *details*                       |
 |---------------|-------------|---------------------------------|
 | `id`            | integer     | not null, primary key           |
-| `watch_list_id` | integer     | not null, indexed, foreign key  |
+| `watchlist_id` | integer     | not null, indexed, foreign key  |
 | `stock_id`      | integer     | not null, indexed, foreign key  |
 | `num_shares`    | integer     | not null                        |
-
-
+ * `watchlist_id` references `watchlists`
