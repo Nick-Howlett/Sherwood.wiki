@@ -24,3 +24,10 @@
 | `avg_vol`              | float       | not null                        |
  * index on `name, unique: true`
  * index on `code, unique: true`
+
+## `watchlists`
+| *column name*        | *data type* | *details*                       |
+|----------------------|-------------|---------------------------------|
+| `id`                   | integer     | not null, primary key           |
+| `user_id`              | integer     | not null, foreign_key           |
+ * `user_id` references `users`
