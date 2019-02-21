@@ -40,3 +40,7 @@
 | `stock_id`      | integer     | not null, indexed, foreign key  |
 | `num_shares`    | integer     | not null                        |
  * `watchlist_id` references `watchlists`
+ * `stock_id` references `stocks`
+ * index on `watchlist_id`
+ * index on `stock_id`
+
