@@ -12,7 +12,6 @@
 
 | *column name*        | *data type* | *details*                       |
 |----------------------|-------------|---------------------------------|
-| column name          | data type   | details                         |
 | id                   | integer     | not null, primary key           |
 | name                 | string      | not null, indexed               |
 | code                 | string      | not null, indexed               |
