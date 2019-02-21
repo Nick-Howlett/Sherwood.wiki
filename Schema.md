@@ -8,3 +8,17 @@
 | `session_key`          | string    | not null, indexed, unique       |
  * index on `username, unique: true`
  * index on `session_key, unique: true`
+## `stocks`
+
+| *column name*        | *data type* | *details*                       |
+|----------------------|-------------|---------------------------------|
+| column name          | data type   | details                         |
+| id                   | integer     | not null, primary key           |
+| name                 | string      | not null, indexed               |
+| ceo                  | string      | not null                        |
+| employees            | integer     | not null                        |
+| hq_location          | string      | not null                        |
+| founded              | integer     | not null                        |
+| market_cap           | integer     | not null                        |
+| price_earnings_ratio | float       | not null                        |
+| avg_vol              | float       | not null                        |
