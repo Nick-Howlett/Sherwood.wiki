@@ -1,3 +1,4 @@
+```
 ##`users`
 | column name          | data type | details                         |
 |----------------------|-----------|---------------------------------|
@@ -6,3 +7,4 @@
 | pass_hash            | string    | not null                        |
 | session_key          | string    | not null, indexed, unique       |
 |                      |           |                                 |
+```
