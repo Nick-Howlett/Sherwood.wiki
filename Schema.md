@@ -31,3 +31,13 @@
 | `id`                   | integer     | not null, primary key           |
 | `user_id`              | integer     | not null, foreign_key           |
  * `user_id` references `users`
+
+## `watchlist_items`
+| *column name* | *data type* | *details*                       |
+|---------------|-------------|---------------------------------|
+| `id`            | integer     | not null, primary key           |
+| `watch_list_id` | integer     | not null, indexed, foreign key  |
+| `stock_id`      | integer     | not null, indexed, foreign key  |
+| `num_shares`    | integer     | not null                        |
+
+
