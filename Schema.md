@@ -12,18 +12,12 @@
 
 | *column name*        | *data type* | *details*                       |
 |----------------------|-------------|---------------------------------|
-| `id`                   | integer     | not null, primary key           |
-| `name`                 | string      | not null, indexed               |
-| `code`                 | string      | not null, indexed               |
-| `ceo`                  | string      | not null                        |
-| `employees`            | integer     | not null                        |
-| `hq_location`          | string      | not null                        |
-| `founded`              | integer     | not null                        |
-| `market_cap`           | integer     | not null                        |
-| `price_earnings_ratio` | float       | not null                        |
-| `avg_vol`              | float       | not null                        |
+| `id`                 | integer     | not null, primary key           |
+| `name`               | string      | not null, indexed               |
+| `symbol`             | string      | not null, indexed               |
+
  * index on `name, unique: true`
- * index on `code, unique: true`
+ * index on `symbol, unique: true`
 
 ## `watchlists`
 | *column name*        | *data type* | *details*                       |
