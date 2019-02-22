@@ -54,7 +54,7 @@
 ## `articles`
 | *column name* | *data type* | *details*                       |
 |---------------|-------------|---------------------------------|
-|id            | integer     | not null, primary key           |
-| title         | string      | not null, indexed               |
-| body          | string      | not null                        |
+|`id`            | integer     | not null, primary key           |
+| `title`         | string      | not null, indexed               |
+| `body`          | string      | not null                        |
  * index on `title, unique: true`
