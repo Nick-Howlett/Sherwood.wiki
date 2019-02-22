@@ -27,7 +27,7 @@
 | `stock_id`      | integer     | not null, indexed, foreign key  |
 | `num_shares`    | integer     | not null                        |
 
- *`user_id` references `user`
+ * `user_id` references `user`
  * `stock_id` references `stock`
  * index on `user_id`
  * index on `stock_id`
