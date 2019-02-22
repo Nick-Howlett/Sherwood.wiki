@@ -19,6 +19,19 @@
  * index on `name, unique: true`
  * index on `symbol, unique: true`
 
+## `stock_ownerships`
+| *column name* | *data type* | *details*                       |
+|---------------|-------------|---------------------------------|
+| `id`            | integer     | not null, primary key           |
+| `user_id`       | integer     | not null, indexed, foreign key  |
+| `stock_id`      | integer     | not null, indexed, foreign key  |
+| `num_shares`    | integer     | not null                        |
+
+ *`user_id` references `user`
+ * `stock_id` references `stock`
+ * index on `user_id`
+ * index on `stock_id`
+
 ## `watchlists`
 | *column name*        | *data type* | *details*                       |
 |----------------------|-------------|---------------------------------|
