@@ -17,20 +17,20 @@
             6: {
                 id: 6,
                 name: "Apple",
-                code: "AAPL"
+                symbol: "AAPL"
             }, 
 
             293: {
                 id: 293,
                 name: "AK Steel",
-                code: "AKS"
+                symbol: "AKS"
 
             },
 
             38: {
                 id: 38,
                 name: "Alphabet",
-                code: "GOOGL"
+                symbol: "GOOGL"
             }
 
         },
