@@ -35,7 +35,7 @@
 
         },
 
-        stock_ownerships: {
+        stockOwnerships: {
             9047: {
                 id: 9047,
                 user_id: 17,
@@ -45,15 +45,15 @@
 
             1937: {
                 id: 1937,
-                user_id: 17,
-                stock_id: 293,
+                userId: 17,
+                stockId: 293,
                 shares: 19
             },
 
             837: {
                 id: 837,
-                user_id: 6,
-                stock_id: 293,
+                userId: 6,
+                stockId: 293,
                 shares: 103
             }
         },
@@ -61,32 +61,32 @@
         watchlists: {
             18: {
                 id: 18,
-                user_id: 6
+                userId: 6
             },
 
             129: {
                 id: 129
-                user_id: 17
+                userId: 17
             }
         },
 
-        watchlist_items: {
+        watchlistItems: {
             1293: {
                 id: 1293,
-                watchlist_id: 18,
-                stock_id: 6
+                watchlistId: 18,
+                stockId: 6
             },
 
             2314: {
                 id: 2314,
-                watchlist_id: 18,
-                stock_id: 293
+                watchlistId: 18,
+                stockId: 293
             },
 
             938: {
                 id: 938,
-                watchlist_id: 129,
-                stock_id: 6
+                watchlistId: 129,
+                stockId: 6
             }
         },
 
