@@ -10,8 +10,8 @@
     dynamically displayed for each time point.
 4. **Stock Detail (2 Days)**
     * Logged in users can view pages detailing invidual stocks
-    * Stock detail page displays a chart with the same time periods as the profile view, as well as information on the 
-    company and company-related news. 
+    * Stock detail page displays a responsive chart with the same time periods as the profile view, as well as information 
+    on the company and company-related news. 
 5. **Watchlist (1 Day)**
 6. **Stock Search (1 Day)**
 7. **Production README (.5 Days)**
