@@ -1,4 +1,4 @@
 Welcome to Nick's clone of Robin Hood!
  * **[MVP List](https://github.com/Nick-Howlett/Full-Stack-Project/wiki/MVP-List)**
- * [Schema](https://github.com/Nick-Howlett/Full-Stack-Project/wiki/Schema)
- * [Sample State](https://github.com/Nick-Howlett/Full-Stack-Project/wiki/Sample-State)
+ * **[Schema](https://github.com/Nick-Howlett/Full-Stack-Project/wiki/Schema)**
+ * **[Sample State](https://github.com/Nick-Howlett/Full-Stack-Project/wiki/Sample-State)**
