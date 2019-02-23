@@ -12,6 +12,13 @@
     * Logged in users can view pages detailing invidual stocks
     * Stock detail page displays a responsive chart with the same time periods as the profile view, as well as information 
     on the company and company-related news. 
+    * Users can buy and sell stock on the stock detail page
 5. **Watchlist (1 Day)**
+    * Logged in users are shown their watchlist, individual stock pages display button to add or remove stock from
+    watchlist.
+    * Watchlist defaults to preset companies on user creation
+    * Users are shown a list of owned stocks at the top of their watchlist.
 6. **Stock Search (1 Day)**
+    * Users can type a stock or company name into the top search bar to dynamically display a list of matches
+    * List items link to stock detail page
 7. **Production README (.5 Days)**
