@@ -12,7 +12,7 @@
     * Logged in users can view pages detailing invidual stocks
     * Stock detail page displays a responsive chart with the same time periods as the profile view, as well as information 
     on the company and company-related news. 
-    * Users can buy and sell stock on the stock detail page
+    * Users can buy and sell shares of stock on stock detail page.
 5. **Watchlist (1 Day)**
     * Logged in users are shown their watchlist, individual stock pages display button to add or remove stock from
     watchlist.
