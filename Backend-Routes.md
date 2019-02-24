@@ -11,4 +11,4 @@
 * `DELETE /api/session` - log out
 
 `stocks`
-* `GET /api/stocks/stockId` - returns the stock's symbol for use in external API call to get stock info.
+* `GET /api/stocks/:stock_id` - returns the stock's symbol for use in external API call to get stock info.
