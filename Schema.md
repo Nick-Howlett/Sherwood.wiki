@@ -1,6 +1,6 @@
 ## `users`
 
-| *column name*        |*data type*| *details*                       |
+| **column name**        |**data type**| **details**                       |
 |----------------------|-----------|---------------------------------|
 | `id`                   | integer   | not null, primary key           |
 | `username`             | string    | not null, indexed, unique       |
@@ -10,7 +10,7 @@
  * index on `session_key, unique: true`
 ## `stocks`
 
-| *column name*        | *data type* | *details*                       |
+| **column name**        | **data type** | **details**                       |
 |----------------------|-------------|---------------------------------|
 | `id`                 | integer     | not null, primary key           |
 | `name`               | string      | not null, indexed               |
@@ -20,7 +20,7 @@
  * index on `symbol, unique: true`
 
 ## `stock_ownerships`
-| *column name* | *data type* | *details*                       |
+| **column name** | **data type** | **details**                       |
 |---------------|-------------|---------------------------------|
 | `id`            | integer     | not null, primary key           |
 | `user_id`       | integer     | not null, indexed, foreign key  |
@@ -32,14 +32,14 @@
  * index on `[:user_id, :stock_id], unique: true`
 
 ## `watchlists`
-| *column name*        | *data type* | *details*                       |
+| **column name**        | **data type** | **details**                       |
 |----------------------|-------------|---------------------------------|
 | `id`                   | integer     | not null, primary key           |
 | `user_id`              | integer     | not null, foreign_key           |
  * `user_id` references `users`
 
 ## `watchlist_items`
-| *column name* | *data type* | *details*                       |
+| **column name** | **data type** | **details**                       |
 |---------------|-------------|---------------------------------|
 | `id`            | integer     | not null, primary key           |
 | `watchlist_id` | integer     | not null, indexed, foreign key  |
@@ -51,7 +51,7 @@
 
 
 ## `articles`
-| *column name* | *data type* | *details*                       |
+| **column name** | **data type** | **details**                      |
 |---------------|-------------|---------------------------------|
 |`id`            | integer     | not null, primary key           |
 | `title`         | string      | not null, indexed               |
