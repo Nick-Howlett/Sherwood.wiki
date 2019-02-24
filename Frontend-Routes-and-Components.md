@@ -11,9 +11,9 @@ Component hierarchy:
       * `ProfileChart`
     * `WatchList`
         *`OwnedStocks`
-            *`OwnedStock`
-        *`WatchedStocks`
-            *`WatchListItem`
+            * `OwnedStock`
+        * `WatchedStocks`
+            * `WatchListItem`
     * `ArticlesComponent`
       * `Article`
 * `/login`
@@ -22,7 +22,7 @@ Component hierarchy:
     * `SessionForm`
 * `/stocks`
   * `/stocks/:stockId`
-      *`StockChart`
-      *`StockInfo`
-      *`TradePanel`
+      * `StockChart`
+      * `StockInfo`
+      * `TradePanel`
 
