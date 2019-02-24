@@ -8,5 +8,21 @@ Component hierarchy:
   The following components are rendered by our router, and will sit between `NavBar` and `Footer` in the hierarchy.
 * `/`
     * `Profile`
+      * `ProfileChart`
+    * `WatchList`
+        *`OwnedStocks`
+            *`OwnedStock`
+        *`WatchedStocks`
+            *`WatchListItem`
+    * `ArticlesComponent`
+      * `Article`
 * `/login`
     * `SessionForm`
+* `/signup`
+    * `SessionForm`
+* `/stocks`
+  * `/stocks/:stockId`
+      *`StockChart`
+      *`StockInfo`
+      *`TradePanel`
+
