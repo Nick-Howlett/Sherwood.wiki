@@ -47,7 +47,7 @@
 | `num_shares`    | integer     | not null                        |
  * `watchlist_id` references `watchlists`
  * `stock_id` references `stocks`
- * index on `[:watchlist_id, :stock_id]`, unique: true
+ * index on `[:watchlist_id, :stock_id], unique: true`
 
 
 ## `articles`
