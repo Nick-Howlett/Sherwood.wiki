@@ -29,7 +29,7 @@
 
  * `user_id` references `user`
  * `stock_id` references `stock`
- * index on [`user_id`, `stock_id`], unique: true
+ * index on `[:user_id, :stock_id], unique: true`
 
 ## `watchlists`
 | *column name*        | *data type* | *details*                       |
@@ -47,7 +47,7 @@
 | `num_shares`    | integer     | not null                        |
  * `watchlist_id` references `watchlists`
  * `stock_id` references `stocks`
- * index on [`watchlist_id`, `stock_id`], unique: true
+ * index on `[:watchlist_id, :stock_id]`, unique: true
 
 
 ## `articles`
