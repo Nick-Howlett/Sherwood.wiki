@@ -12,5 +12,3 @@
 
 `stocks`
 * `GET /api/stocks/stockId` - returns the stock's symbol for use in external API call to get stock info.
-
-`
