@@ -2,6 +2,7 @@ Component hierarchy:
  * `Root`
     * `App`
       * `NavBar`
+        * `SearchBar`
       * Route-rendered components as shown below
       * `Footer`
 
@@ -10,7 +11,7 @@ Component hierarchy:
     * `Profile`
       * `ProfileChart`
     * `WatchList`
-        *`OwnedStocks`
+        * `OwnedStocks`
             * `OwnedStock`
         * `WatchedStocks`
             * `WatchListItem`
