@@ -1,4 +1,4 @@
-1. **Deployment to Heroku (1 Day)**
+1. **Deployment to Heroku (.5 Days)**
 2. **User Authentication (2 Days)**
     * User can sign up, sign in, and sign out
     * Includes a demo login button to avoid creating a new account to try the site
