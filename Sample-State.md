@@ -98,5 +98,11 @@
             }
         }
     }
+    session: {
+        userId: 17
+    }
+    errors: {
+        session: ["Invalid credentials"]
+    }
 {
 ```
