@@ -31,8 +31,8 @@
       stockOwnerships: {
           9047: {
               id: 9047,
-              user_id: 17,
-              stock_id: 38,
+              userId: 17,
+              stockId: 38,
               numShares: 238
           },
           1937: {
