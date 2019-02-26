@@ -19,12 +19,13 @@
  * index on `name, unique: true`
  * index on `symbol, unique: true`
 
-## `stock_purchases`
+## `transactions`
 | **column name** | **data type** | **details**                       |
 |---------------|-------------|---------------------------------|
 | `id`            | integer     | not null, primary key           |
 | `user_id`       | integer     | not null, indexed, foreign key  |
 | `stock_id`      | integer     | not null, indexed, foreign key  |
+| `transaction_type`| string | not null                           |
 | `stock_price`   | float       | not null                        |
 | `num_shares`    | integer     | not null                        |
 
