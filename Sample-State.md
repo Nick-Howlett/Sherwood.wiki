@@ -40,21 +40,21 @@
                 id: 9047,
                 user_id: 17,
                 stock_id: 38,
-                shares: 238
+                numShares: 238
             },
 
             1937: {
                 id: 1937,
                 userId: 17,
                 stockId: 293,
-                shares: 19
+                numShares: 19
             },
 
             837: {
                 id: 837,
                 userId: 6,
                 stockId: 293,
-                shares: 103
+                numShares: 103
             }
         },
 
