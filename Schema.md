@@ -31,23 +31,16 @@
  * `stock_id` references `stock`
  * index on `[:user_id, :stock_id], unique: true`
 
-## `watchlists`
-| **column name**        | **data type** | **details**                       |
-|----------------------|-------------|---------------------------------|
-| `id`                   | integer     | not null, primary key           |
-| `user_id`              | integer     | not null, foreign_key           |
- * `user_id` references `users`
-
-## `watchlist_items`
-| **column name** | **data type** | **details**                       |
+## `watched_stocks`
+| **column name** | **data type** | **details**                  |
 |---------------|-------------|---------------------------------|
 | `id`            | integer     | not null, primary key           |
-| `watchlist_id` | integer     | not null, indexed, foreign key  |
+| `user_id`       | integer     | not null, indexed, foreign key  |
 | `stock_id`      | integer     | not null, indexed, foreign key  |
-| `num_shares`    | integer     | not null                        |
- * `watchlist_id` references `watchlists`
+
+ * `user_id` references `users`
  * `stock_id` references `stocks`
- * index on `[:watchlist_id, :stock_id], unique: true`
+ * index on `[:user_id, :stock_id], unique: true`
 
 
 ## `articles`
