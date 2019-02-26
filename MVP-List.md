@@ -1,4 +1,7 @@
 # MVP List
+
+This fullstack project is a clone of robinhood, a financial website where users can trade and track stocks, view news about companies, and chart their portfolio's growths/losses over time.
+
 1. **Deployment to Heroku (.5 Days)**
 2. **User Authentication (2 Days)**
     * User can sign up, sign in, and sign out
