@@ -28,7 +28,7 @@
               symbol: "GOOGL"
           }
       },
-      stockPurchases: {
+      transactions: {
           9047: {
               id: 9047,
               userId: 17,
