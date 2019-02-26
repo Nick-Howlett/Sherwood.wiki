@@ -3,7 +3,7 @@
 
 ## API Endpoints
 `users`
-* `GET /api/users/:id` - fetches user id, along with watched and owned stocks for profile.
+* `GET /api/users/:id` - fetches user info, along with watched and owned stocks for profile.
 * `POST /api/users` - sign up
 
 `session`
