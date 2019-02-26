@@ -34,7 +34,8 @@
               userId: 17,
               stockId: 38,
               stockPrice: 103.78,
-              numShares: 238
+              numShares: 238,
+              purchasedAt: 2/18/2017 21:23:07
           },
           1937: {
               id: 1937,
@@ -42,6 +43,7 @@
               stockId: 293,
               stockPrice: 23.38,
               numShares: 19
+              purchasedAt: 2/18/2017 11:03:27
           },
           837: {
               id: 837,
@@ -49,6 +51,7 @@
               stockId: 293,
               stockPrice: 3.87,
               numShares: 103
+              purchasedAt: 2/18/2017 10:37:01
           }
       },
       watchedStocks: {
