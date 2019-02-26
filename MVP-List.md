@@ -20,11 +20,6 @@ This fullstack project is a clone of robinhood, a financial website where users 
     * Stock detail page displays a responsive chart with the same time periods as the profile view, as well as information 
     on the company and company-related news. 
     * Users can buy and sell shares of stock on stock detail page.
-        * Buying and selling is a CRUD operation.
-             * Create a new `stock_ownership` when users first buy stock in a company
-             * Read `stock_ownerships` when displaying the user's owned stocks
-             * Update the `num_shares` value of `stock_ownerships` when users buy and sell stock
-             * Destroy the `stock_ownerships` row when a user sells all stock in a company
     * Adequate Styling
     * Smooth, bug-free navigation
     * Adequate and appropriate seeds to demonstrate the feature
