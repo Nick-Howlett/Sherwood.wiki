@@ -28,23 +28,26 @@
               symbol: "GOOGL"
           }
       },
-      stockOwnerships: {
+      stockPurchases: {
           9047: {
               id: 9047,
               userId: 17,
               stockId: 38,
+              stockPrice: 103.78,
               numShares: 238
           },
           1937: {
               id: 1937,
               userId: 17,
               stockId: 293,
+              stockPrice: 23.38,
               numShares: 19
           },
           837: {
               id: 837,
               userId: 6,
               stockId: 293,
+              stockPrice: 3.87,
               numShares: 103
           }
       },
