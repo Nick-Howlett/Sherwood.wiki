@@ -33,25 +33,28 @@
               id: 9047,
               userId: 17,
               stockId: 38,
+              transactionType: "sale"
               stockPrice: 103.78,
               numShares: 238,
-              purchasedAt: 2/18/2017 21:23:07
+              transactionTime: 2/18/2017 21:23:07
           },
           1937: {
               id: 1937,
               userId: 17,
               stockId: 293,
+              transactionType: "purchase"
               stockPrice: 23.38,
               numShares: 19
-              purchasedAt: 2/18/2017 11:03:27
+              transactionTime: 2/18/2017 11:03:27
           },
           837: {
               id: 837,
               userId: 6,
               stockId: 293,
+              transactionType: "purchase"
               stockPrice: 3.87,
               numShares: 103
-              purchasedAt: 2/18/2017 10:37:01
+              transactionTime: 2/18/2017 10:37:01
           }
       },
       watchedStocks: {
