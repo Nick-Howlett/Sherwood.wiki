@@ -18,4 +18,4 @@
 
 `watched_stocks`
 * `POST /api/watched_stocks/` - user starts watching a stock
-* `DELETE /api/watched_stocks/:stock_id` -user stops watching a stock
+* `DELETE /api/watched_stocks/` -user stops watching a stock
