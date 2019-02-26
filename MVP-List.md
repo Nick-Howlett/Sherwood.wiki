@@ -1,3 +1,4 @@
+#MVP List
 1. **Deployment to Heroku (.5 Days)**
 2. **User Authentication (2 Days)**
     * User can sign up, sign in, and sign out
