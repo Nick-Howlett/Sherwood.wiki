@@ -12,6 +12,9 @@ This fullstack project is a clone of robinhood, a financial website where users 
     months, one year, and all time.
     * Portfolio chart can be moused over to inspect individual time point. Total assets and % lost and gain are 
     dynamically displayed for each time point.
+    * Adequate Styling
+    * Smooth, bug-free navigation
+    * Adequate and appropriate seeds to demonstrate the feature
 4. **Stock Detail (2 Days)**
     * Logged in users can view pages detailing invidual stocks
     * Stock detail page displays a responsive chart with the same time periods as the profile view, as well as information 
@@ -22,12 +25,21 @@ This fullstack project is a clone of robinhood, a financial website where users 
              * Read `stock_ownerships` when displaying the user's owned stocks
              * Update the `num_shares` value of `stock_ownerships` when users buy and sell stock
              * Destroy the `stock_ownerships` row when a user sells all stock in a company
+    * Adequate Styling
+    * Smooth, bug-free navigation
+    * Adequate and appropriate seeds to demonstrate the feature
 5. **Watchlist (1 Day)**
     * Logged in users are shown their watchlist, individual stock pages display button to add or remove stock from
     watchlist.
     * Watchlist defaults to preset companies on user creation
     * Users are shown a list of owned stocks at the top of their watchlist.
+    * Adequate Styling
+    * Smooth, bug-free navigation
+    * Adequate and appropriate seeds to demonstrate the feature
 6. **Stock Search (1 Day)**
     * Users can type a stock or company name into the top search bar to dynamically display a list of matches
     * List items link to stock detail page
+    * Adequate Styling
+    * Smooth, bug-free navigation
+    * Adequate and appropriate seeds to demonstrate the feature
 7. **Production README (.5 Days)**
