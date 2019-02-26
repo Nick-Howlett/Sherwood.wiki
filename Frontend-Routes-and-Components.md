@@ -8,6 +8,7 @@ Component hierarchy:
 
   The following components are rendered by our router, and will sit between `NavBar` and `Footer` in the hierarchy.
 * `/`
+    * `Splash` if user not logged in
     * `Profile`
       * `ProfileChart`
     * `WatchList`
