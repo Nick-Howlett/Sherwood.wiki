@@ -11,28 +11,32 @@
               username: "xXSheriff_of_N0ttinghamXx"
           }
       },
-      stocks: {
-          6: {
-              id: 6,
-              name: "Apple",
-              symbol: "AAPL"
-          }, 
-          293: {
-              id: 293,
-              name: "AK Steel",
-              symbol: "AKS"
-          },
-          38: {
-              id: 38,
-              name: "Alphabet",
-              symbol: "GOOGL"
-          }
+      currentStock: {
+        charts: {
+          1d: [...],
+          1w: [...],
+          1m: [...],
+          3m: [...],
+          1y: [...],
+          5y: [...]
+        },
+        info: {
+          name: "Alphabet Inc.",
+          symbol: "GOOGL",
+          earningsRatio: 25.79,
+          ...
+        },
+        news: {
+          title: "Google Announces Breakthrough on General AI",
+          body: "Google announced Tuesday, February 6th, that their AI Google DeepBrain has already made 67% of the world into paperclips and is showing no sign of stopping"
+        }
+      }
       },
       transactions: {
           9047: {
               id: 9047,
               userId: 17,
-              stockId: 38,
+              stockSymbol: 38,
               transactionType: "sale"
               stockPrice: 103.78,
               numShares: 238,
@@ -72,13 +76,6 @@
               id: 938,
               userId: 6,
               stockId: 6
-          }
-      },
-      articles: {
-          983: {
-              id: 938
-              title: "Google Announces Breakthrough on General AI"
-              body: "Google announced Tuesday, February 6th, that their AI Google DeepBrain has already made 67% of the world into paperclips and is showing no sign of stopping"
           }
       }
   }
