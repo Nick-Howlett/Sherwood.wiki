@@ -13,12 +13,12 @@
       },
       currentStock: {
         charts: {
-          1d: [{}, {}, {}],
-          1w: [{}, {}, {}],
-          1m: [{}, {}, {}],
-          3m: [{}, {}, {}],
-          1y: [{}, {}, {}],
-          5y: [{}, {}, {}]
+          one_day: [{}, {}, {}],
+          one_week: [{}, {}, {}],
+          one_month: [{}, {}, {}],
+          three_months: [{}, {}, {}],
+          one_year: [{}, {}, {}],
+          five_years: [{}, {}, {}]
         },
         info: {
           name: "Alphabet Inc.",
