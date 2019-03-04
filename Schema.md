@@ -6,7 +6,7 @@
 | `username`             | string    | not null, indexed, unique       |
 | `pass_hash`            | string    | not null                        |
 | `session_key`          | string    | not null, indexed, unique       |
-| `buying_power`       | float       | not null                        |
+| `buying_power`       | float       | default: 0                        |
 
  * index on `username, unique: true`
  * index on `session_key, unique: true`
