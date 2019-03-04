@@ -11,7 +11,7 @@
 * `DELETE /api/session` - log out
 
 `stocks`
-* `GET /api/stocks/:id` - returns the stock's symbol for use in external API call to get stock info.
+* `GET /api/stocks/:symbol` - returns the stock's information.
 
 `transactions`
 * `POST /api/transactions/` - creates a new transaction, either purchase or sale of a given stock`
