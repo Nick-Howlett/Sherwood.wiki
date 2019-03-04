@@ -37,7 +37,7 @@
         9047: {
           id: 9047,
           userId: 17,
-          stockSymbol: 38,
+          stockSymbol: "GOOGL",
           transactionType: "sale"
           stockPrice: 103.78,
           numShares: 238,
@@ -46,7 +46,7 @@
         1937: {
           id: 1937,
           userId: 17,
-          stockId: 293,
+          stockSymbol: "AAPL",
           transactionType: "purchase"
           stockPrice: 23.38,
           numShares: 19
@@ -55,7 +55,7 @@
         837: {
           id: 837,
           userId: 6,
-          stockId: 293,
+          stockSymbol: "AKS",
           transactionType: "purchase"
           stockPrice: 3.87,
           numShares: 103
