@@ -24,6 +24,7 @@
 | `founded`            | integer     |                                 |
 | `dividend_yield`     | float       |                                 |
 
+ * index on `name`
  * index on `symbol, unique: true`
 
 ## `transactions`
