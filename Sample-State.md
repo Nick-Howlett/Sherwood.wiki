@@ -66,17 +66,17 @@
         1293: {
           id: 1293,
           userId: 17,
-          stockId: 6
+          stockSymbol: "AAAU"
         },
         2314: {
           id: 2314,
           userId: 17,
-          stockId: 293
+          stockSymbol: "GOOGL"
         },
         938: {
           id: 938,
           userId: 6,
-          stockId: 6
+          stockSymbol: "NFLX"
         }
       }
   }
