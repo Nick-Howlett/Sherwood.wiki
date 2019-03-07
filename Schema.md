@@ -52,12 +52,3 @@
  * `user_id` references `users`
  * `stock_id` references `stocks`
  * index on `[:user_id, :stock_id], unique: true`
-
-
-## `articles`
-| **column name** | **data type** | **details**                      |
-|---------------|-------------|---------------------------------|
-|`id`            | integer     | not null, primary key           |
-| `title`         | string      | not null, indexed               |
-| `body`          | string      | not null                        |
- * index on `title, unique: true`
