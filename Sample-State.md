@@ -110,6 +110,7 @@
   }
   errors: {
       session: ["Invalid credentials"]
+      transaction: ["Not enough buying power"]
   }
 {
 ```
