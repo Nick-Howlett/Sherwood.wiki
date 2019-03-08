@@ -84,16 +84,22 @@
       watchedStocks: {
         1293: {
           id: 1293,
+          chart: [{}. {}, {}],
+          prev: 1237.02
           userId: 17,
           stockSymbol: "AAAU"
         },
         2314: {
           id: 2314,
+          chart: [{}. {}, {}],
+          prev: 847.02
           userId: 17,
           stockSymbol: "GOOGL"
         },
         938: {
           id: 938,
+          chart: [{}. {}, {}],
+          prev: 38.27
           userId: 6,
           stockSymbol: "NFLX"
         }
