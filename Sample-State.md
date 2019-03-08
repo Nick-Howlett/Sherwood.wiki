@@ -14,25 +14,45 @@
       stocks: {
         GOOGL: {
           charts: {
-            one_day: [{}, {}, {}],
-            one_week: [{}, {}, {}],
-            one_month: [{}, {}, {}],
-            three_months: [{}, {}, {}],
-            one_year: [{}, {}, {}],
-            five_years: [{}, {}, {}]
+            1d: [{}, {}, {}],
+            1w: [{}, {}, {}],
+            1m: [{}, {}, {}],
+            3m: [{}, {}, {}],
+            1y: [{}, {}, {}],
+            5y: [{}, {}, {}]
           },
-          info: {
-            name: "Alphabet Inc.",
-            symbol: "GOOGL",
-            earningsRatio: 25.79,
-            ...
+          stocks: {
+             "GOOGL": {
+                name: "Alphabet Inc.",
+                symbol: "GOOGL",
+                earningsRatio: 25.79,
+                ...
+             },
+             ...
           },
           news: {
-            title: "Google Announces Breakthrough on General AI",
-            body: "Google announced Tuesday, February 6th, that their AI Google DeepBrain has already made 67% of the world into paperclips and is showing no sign of stopping"
+            articles{
+              title: "Google Announces Breakthrough on General AI",
+              description: "Google announced Tuesday, February 6th, that their AI Google DeepBrain has already made 67% of 
+              the world into paperclips and is showing no sign of stopping",
+              source: BBC,
+              ...
+            },
+          },
+          search: {
+             "AAAU": {
+                  symbol: "AAAU",
+                  name: "Perth Mint Physical Gold",
+              }
+            "AA" {
+                symbol: "AA",
+                name: "Alcoa",
+            },
+            ...
           }
-        }
-      }
+          s
+        },
+      },
       transactions: {
         9047: {
           id: 9047,
