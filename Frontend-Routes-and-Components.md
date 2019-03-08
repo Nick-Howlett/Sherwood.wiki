@@ -28,5 +28,5 @@ Component hierarchy:
       * `Chart`
       * `StockAbout`
       * `News`
-      * `StockTransaction`
+      * `StockTransactionForm`
 
