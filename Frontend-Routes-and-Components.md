@@ -12,13 +12,10 @@ Component hierarchy:
         * `SplashNav`
         * `SplashBody`
     * `Profile`
-      * `ProfileChart`
+      * `Chart`
     * `WatchList`
-        * `OwnedStocks`
-            * `OwnedStock`
-        * `WatchedStocks`
-            * `WatchListItem`
-    * `ArticlesComponent`
+         * `WatchListItem`
+    * `News`
       * `Article`
 * `/login`
     * `SessionForm`
@@ -28,7 +25,8 @@ Component hierarchy:
     * `SessionForm`
 * `/stocks`
   * `/stocks/:stockId`
-      * `StockChart`
-      * `StockInfo`
-      * `TradePanel`
+      * `Chart`
+      * `StockAbout`
+      * `News`
+      * `StockTransaction`
 
