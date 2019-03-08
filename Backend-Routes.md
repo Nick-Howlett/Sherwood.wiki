@@ -10,7 +10,7 @@
 * `DELETE /api/session` - log out
 
 `stocks`
-* `GET` /api/stocks/` - Returns all stocks for use in search.
+* `GET /api/stocks/` - Returns all stocks for use in search.
 * `GET /api/stocks/:symbol` - returns the stock's information.
 
 `transactions`
