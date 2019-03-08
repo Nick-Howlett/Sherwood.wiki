@@ -24,6 +24,8 @@ Component hierarchy:
     * `SessionForm`
 * `/signup`
     * `SessionForm`
+* `/demologin`
+    * `SessionForm`
 * `/stocks`
   * `/stocks/:stockId`
       * `StockChart`
