@@ -6,7 +6,7 @@
 | `username`             | string    | not null, indexed, unique       |
 | `pass_hash`            | string    | not null                        |
 | `session_key`          | string    | not null, indexed, unique       |
-| `buying_power`       | float       | default: 0                        |
+| `buying_power`       | float       | default: 3000                   |
 
  * index on `username, unique: true`
  * index on `session_key, unique: true`
@@ -42,13 +42,14 @@
  * index on `user_id`
  * index on `symbol`
 
-## `watched_stocks`
+## `stock_watches`
 | **column name** | **data type** | **details**                  |
 |---------------|-------------|---------------------------------|
 | `id`            | integer     | not null, primary key           |
 | `user_id`       | integer     | not null, indexed, foreign key  |
-| `stock_id`      | integer     | not null, indexed, foreign key  |
+| `symbol`      | string     | not null, indexed, foreign key  |
 
  * `user_id` references `users`
- * `stock_id` references `stocks`
- * index on `[:user_id, :stock_id], unique: true`
+ * `symbol` references `stocks`
+ * index on `[:user_id, :symbol], unique: true`
+ * index on `symbol`
