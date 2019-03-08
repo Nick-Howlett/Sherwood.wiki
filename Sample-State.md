@@ -14,12 +14,12 @@
       stocks: {
         GOOGL: {
           charts: {
-            1d: [{}, {}, {}],
-            1w: [{}, {}, {}],
-            1m: [{}, {}, {}],
-            3m: [{}, {}, {}],
-            1y: [{}, {}, {}],
-            5y: [{}, {}, {}]
+            "1d": [{}, {}, {}],
+            "1w": [{}, {}, {}],
+            "1m": [{}, {}, {}],
+            "3m": [{}, {}, {}],
+            "1y": [{}, {}, {}],
+            "5y": [{}, {}, {}]
           },
           stocks: {
              "GOOGL": {
@@ -33,8 +33,7 @@
           news: {
             articles{
               title: "Google Announces Breakthrough on General AI",
-              description: "Google announced Tuesday, February 6th, that their AI Google DeepBrain has already made 67% of 
-              the world into paperclips and is showing no sign of stopping",
+              description: "Google announced Tuesday, February 6th, that their AI Google DeepBrain has already made 67% of the world into paperclips and is showing no sign of stopping",
               source: BBC,
               ...
             },
